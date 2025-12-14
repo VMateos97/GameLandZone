@@ -1,0 +1,43 @@
+#navbar{
+	display: grid;
+	justify-content: center;
+	align-items: center;
+	position: fixed;
+	z-index: 2;
+	background-color: rgba(0, 0, 0, 0.7);
+}
+
+.form-control{
+    background-color: rgba(0, 0, 0, 0.4);
+	border-color: #a200ff;
+	text-align: center;
+	color: #ffffff;
+	border-width: 2px;
+	border-radius: 25px;
+}
+
+.form-control:hover{
+	border-color: #ffffff;
+	border-width: 6%;
+}
+
+.form-control::placeholder{
+    color: #ffffff;
+	font-weight: bold;
+}
+
+#button_search{
+	background: rgba(0, 0, 0, 0.5);
+	border-width: 2px;
+	border-radius: 25px;
+	border-color: #a200ff;
+}
+
+#button_search:hover{
+	background: #a200ff;
+	border-color: #ffffff;
+}
+
+#logo-search{
+	color: rgb(255, 255, 255);
+}

@@ -1,0 +1,19 @@
+#logo {
+    width: 100%;
+}
+
+.enlace_inicio {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#appBar {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#texto_menu {
+    text-decoration: none;
+    color: #000000;
+}

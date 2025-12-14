@@ -1,0 +1,93 @@
+
+.contenedor_principal_juego{
+    display: flex; 
+    flex-direction: column;
+}
+
+.contenedor_titulo_juego{
+    width: 200px; 
+    height: 50px; 
+    text-align: center; 
+    justify-content: center;
+}
+
+.nombre_juego{
+    font-size: 15px; color: white;
+}
+
+.imagen_juego{
+    width: 200px;
+    height: 300px;
+    border-radius: 3%;
+}
+
+.contenedor {
+    border-radius: 5%;
+    --border-size: 0.3rem;
+    border: var(--border-size) dotted transparent;
+    background-image: linear-gradient(
+        to right,
+        rgb(255 255 255 / var(--opacity)),
+        rgb(255 255 255 / var(--opacity))
+    ),
+    conic-gradient(
+        from var(--angle),
+        #8400ff 0deg 90deg,
+        #00abfb 90deg 180deg,
+        #8400ff 180deg 270deg,
+        #00abfb 270deg 360deg
+    );
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    animation: rotate 8s linear infinite, opacityChange 3s infinite alternate;
+}
+
+
+.contenedor:hover img {
+    -webkit-transform:scale(1.1);
+    transform:scale(1.1);
+    border-radius: 5%;
+    --border-size: 0.3rem;
+    border: var(--border-size) dotted transparent;
+    background-image: linear-gradient(
+        to right,
+        rgb(255 255 255 / var(--opacity)),
+        rgb(255 255 255 / var(--opacity))
+    ),
+    conic-gradient(
+        from var(--angle),
+        #8400ff 0deg 90deg,
+        #00abfb 90deg 180deg,
+        #8400ff 180deg 270deg,
+        #00abfb 270deg 360deg
+    );
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    animation: rotate 8s linear infinite, opacityChange 3s infinite alternate;
+}
+    
+
+@property --opacity {
+    syntax: "<number>";
+    initial-value: 0.5;
+    inherits: false;
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes opacityChange {
+    to {
+        --opacity: 1;
+    }
+}
+
+@keyframes rotate {
+    to {
+        --angle: 360deg;
+    }
+}
+
